@@ -1,0 +1,28 @@
+# 模型文件（太大，用户自行下载）
+models/
+*.moc3
+*.model3.json
+
+# 生成的视频和音频
+output.mp4
+*.mp4
+*.mp3
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 临时文件
+.DS_Store
+*.tmp
+temp/
+
+# IDE
+.vscode/
+.idea/
